@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data</title>
+    <link rel="stylesheet" href="CSS/data.css"/>
+    <link rel="stylesheet" href="CSS/style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-left">
+                <img src="images/logo.png"/>
+                <p>CyberSpark</p>
+            </div>
+             <div class="nav-right">
+                <p><a href="index.html" class="nav-links"><i class="fa-solid fa-home"></i>Home</a></p>
+                <p><a href="CS-info.html" class="nav-links"><i class="fa-solid fa-circle-info"></i>CS-Info</a></p>
+                <p><a href="About-US.html" class="nav-links"><i class="fa-solid fa-user"></i>About Us</a></p>
+                <p><a href="Data.html" class="nav-links"><i class="fa-solid fa-flag"></i>Data</a></p>
+                <i id="ham-burger" class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    
+    <div class="mini-nav-bar">
+            <a href="index.html" class="mini-nav-links"><i class="fa-solid fa-home"></i>Home</a>
+            <a href="CS-info.html" class="mini-nav-links"><i class="fa-solid fa-circle-info"></i>CS-Info</a>
+            <a href="About-US.html" class="mini-nav-links"><i class="fa-solid fa-user"></i>About Us</a><br>
+            <a href="Data.html" class="mini-nav-links"><i class="fa-solid fa-flag"></i>Data</a>
+    </div>
+    </header>
+
+    <div id="cursor-glow"></div>
+    <div class="container">
+        <header class="header">
+            <h1>Data Collected From Survey</h1>
+            <p>This is the <b>Data</b> that we have collected from the students by making them to fill the <b>google form</b> of <b>CyberSecurity Awareness among Students</b>.Response of the question can be seen on clicking the particular question</p>
+        </header>
+
+        <section id="question-list"></section>
+    </div>
+
+    <div id="data-modal">
+        <div class="glass-modal custom-scrollbar">
+            <div class="modal-header">
+                <button class="close-button" onclick="closeModal()">×</button>
+            </div>
+            <div class="modal-content-inner custom-scrollbar">
+                <div class="modal-image-section">
+                    <img id="modal-image" src="" alt="Image related to the question">
+                </div>
+                <div class="modal-summary-section">
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-summary"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="message-box" class="message-box"></div>
+    
+    <footer class="footer">
+        <div class="footer-content">           
+            <div class="footer-section about">
+                <h4>CyberSecurity Awareness Project</h4>
+                <p>Analyzing key security behaviors and promoting safer digital practices through clear data visualization and education.</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-home"></i>Home</a></li>
+                    <li><a href="CS-info.html"><i class="fa-solid fa-circle-info"></i>CS-Info</a></li>
+                    <li><a href="About-US.html"><i class="fa-solid fa-user"></i>About Us</a></li>
+                    <li><a href="Data.html"><i class="fa-solid fa-flag"></i>Data</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CyberSecurity Awareness Initiative. All rights reserved.</p>
+            <p>This is a group project of students SYCS-A (202403001-202403005)</p>
+        </div>
+    </footer>
+
+    <script src="JS/data.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+</html>
