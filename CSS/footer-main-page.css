@@ -1,0 +1,25 @@
+.footer-main-page{
+    height:100px;
+    background-color:#0a0a0a;
+    display:flex;justify-content: end;align-items: center;
+    padding:20px;
+}
+
+.button-get-started{
+    text-align: center;
+    color:black;
+    height:40px;
+    background-color:white;
+    padding:8px;
+    border:none;
+    font:400 15px Arial;
+    border-radius:10px;
+    transition:all 0.5s linear;
+}
+.button-get-started:hover{
+    background-color:aqua;
+    color:white;
+    text-shadow:0 0 10x black;
+    box-shadow:5px 5px 20px aqua,-5px -5px 20px aqua;
+    scale:1.02;
+}

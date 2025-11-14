@@ -1,0 +1,31 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+.intro-section-1{
+    display:inline-block;
+    text-align:center;
+    padding:50px 0;
+    font-size:20px;
+    background-color:#0a0a0a;
+    color:white;
+    border-bottom:2px solid aqua;
+}
+
+h1{
+    font:700 40px Arial;
+    margin:10px 5px;
+}
+
+.span1{
+    color:aqua;
+}
+.span2{
+    color:rgb(255,0, 0);
+}
+
+.intro-section-1 p{
+    padding:5px 10px;
+}

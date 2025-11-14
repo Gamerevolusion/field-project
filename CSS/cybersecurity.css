@@ -1,0 +1,60 @@
+.section-cyber-security {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 10%;
+  background: #0a0a0a;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.text-cyber-security {
+  flex: 1;
+}
+
+.text-cyber-security h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.text-cyber-security h1 span {
+  color: #00ffff; /* cyber blue glow */
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
+.text-cyber-security p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #cccccc;
+}
+
+.section-cyber-security img {
+  flex: 1;
+  max-width: 500px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.section-cyber-security img:hover {
+  transform: scale(1.05);
+}
+
+
+
+/* Responsive for mobile */
+@media (max-width: 900px) {
+  .section-cyber-security {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+  }
+
+  .section-cyber-security img {
+    margin-top: 30px;
+    max-width: 100%;
+  }
+}

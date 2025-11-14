@@ -1,0 +1,63 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+.Cyber-Threats-Section-2{
+    display:flex; justify-content:center;align-items:center;
+    background-color:#0a0a0a;padding:50px 30px;
+    flex-wrap:wrap;
+    color:white;
+    border-bottom:2px solid aqua;
+}
+
+.Threat-Img img{
+    height:200px;
+    filter:grayscale(100%);
+    transition:all 0.5s linear cubic-bezier(0.075, 0.82, 0.165, 1);
+    animation: imgblink 1s infinite linear;
+}
+
+@keyframes imgblink {
+    to{
+        filter:grayscale(0);
+        scale:1.05;
+        box-shadow:0 0 20px aqua;
+    }
+}
+
+.Threat-Info{
+    padding:20px 5px;
+}
+
+.Threat-Info H1{
+    font:900 40px arial;
+    color:aqua;
+}
+
+.Threat-Info p{
+    padding:5px 2px;
+    font-size:18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.Threat-Info button{
+    background-color:white;
+    color:black;
+    border:none;
+    padding:10px 10px;
+    font-size:15px;
+    margin-top:10px;
+    border-radius:10px;
+}
+
+.Threat-Info button:hover{
+    transition:all 0.5s linear;
+    background-color:aqua;
+    color:white;
+    text-shadow:0 0 10px black;
+    box-shadow:0 0 20px aqua;
+}
+
+
